@@ -1,0 +1,19 @@
+name: Idea
+description: Suggest a new feature or an improvement
+labels: ["source:user", "type:feature"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Inklab to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? What are you trying to draw or do?
+  - type: textarea
+    id: details
+    attributes:
+      label: Inklab version and browser
+      description: Filled in when you come from Menu → Report a problem.

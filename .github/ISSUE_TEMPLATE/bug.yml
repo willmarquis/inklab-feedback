@@ -1,0 +1,28 @@
+name: Bug
+description: Something in Inklab doesn't work as expected
+labels: ["source:user", "type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Security issue? Don't post it here: email security@inklab.ing."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Draw two rectangles\n2. Connect them with an elbow arrow\n3. ..."
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or files
+      description: Drag images here, or a small diagram zipped (GitHub doesn’t take .inklab files as they are). Don’t attach anything private.
+  - type: textarea
+    id: details
+    attributes:
+      label: Inklab version and browser
+      description: Filled in when you come from Menu → Report a problem. Otherwise, the version is at the bottom of Inklab's main menu.
